@@ -527,10 +527,10 @@ Global 상주 메모리 $`\color{#E8352E}\textbf{▼60\%}`$
 
 **관련 코드**
 - [[📄DistanceActivation.cs (⑤ 거리 판정 · 히스테리시스)]](https://github.com/vfly1189/OperationKivotos-Code/blob/main/Assets/Scripts/Managers/Activation/DistanceActivation.cs)
-- [[📄ActivationPolicies.cs (7가지 방식 생성)]](https://github.com/vfly1189/OperationKivotos-Code/blob/main/Assets/Scripts/Managers/Activation/ActivationPolicies.cs)
+- [[📄ActivationPolicies.cs (7가지 방식 생성)]](https://github.com/vfly1189/OperationKivotos-Code/blob/059addb/Assets/Scripts/Managers/Activation/ActivationPolicies.cs)
 - [[📄ActivationManager.cs (판정 실행 · 방식 간 결과 비교)]](https://github.com/vfly1189/OperationKivotos-Code/blob/main/Assets/Scripts/Managers/Activation/ActivationManager.cs)
 - [[📄SpawnerManager.cs (활성화 · 갱신 LOD 적용)]](https://github.com/vfly1189/OperationKivotos-Code/blob/main/Assets/Scripts/Managers/Core/Field/SpawnerManager.cs)
-- [[📄측정 문서 (정책 비교 · 갱신 LOD 결과)]](https://github.com/vfly1189/OperationKivotos-Code/tree/main/docs/FieldEntity)
+- [[📄측정 문서 (정책 비교 · 갱신 LOD 결과)]](https://github.com/vfly1189/OperationKivotos-Code/tree/main/docs/Portfolio2026/FieldEntity)
 
 <div align="right">
   <a href="#toc-bluearchive">⬆️ 프로젝트 목차로 돌아가기</a>
